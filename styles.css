@@ -1,0 +1,1074 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: #bedbe7;
+background: linear-gradient(90deg,rgb(208, 234, 245) 0%, rgba(255, 255, 255, 1) 50%, rgb(217, 238, 238) 100%);
+    font-family: 'Edu NSW ACT Cursive', cursive, 'Montserrat', sans-serif;
+}
+header .descuento{ 
+    color: #fff;
+    background-color: #000;
+    padding: 0.7rem;
+    font-size: 0.8rem;
+    text-align: center;
+    margin: 0;
+   }
+nav {
+    margin: 0;
+    position:sticky;         /* Siempre arriba */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3.5rem;;            /* Altura real de la barra */
+    display: flex;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4); /* Transparencia */
+    z-index: 1000;           /* Para que quede encima */
+     backdrop-filter: blur(8px); /* 🔥 borroso */
+}
+nav .logo{
+    margin:3.5rem;
+    padding: 0.6rem;
+    float: left;
+    height: 1.2rem;
+    width: 6.25rem;
+    font-size: contain;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    background: url(imagen/LOGO360_BCO.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+nav ul{
+    top: 0;
+    left: 0;
+    list-style: none;
+    float: left;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+nav ul a.pan {
+    line-height: 0px;
+    color: #fff;
+    padding: 0.75rem;
+    text-decoration: none;
+    font-size: 0.7rem;
+    font-weight: lighter;
+    text-transform: uppercase;
+}
+
+nav ul  a:hover {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 0.4rem;
+     }
+
+nav .compras{
+  position: absolute;      /* Permite colocar en la esquina */
+    top: -0.4rem;             /* Ajusta la distancia desde arriba */
+    right: -3rem;           /* Ajusta la distancia desde la derecha */
+   margin:1rem;
+    padding: 0.1rem;
+    float: right;
+    height: 1.2rem;
+    width: 6.25rem;
+    font-size: contain;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-image: url(imagen/bolso.png);
+    color: #fff;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+nav .compras1{
+  position: absolute;      /* Permite colocar en la esquina */
+    top: -0.4rem;             /* Ajusta la distancia desde arriba */
+    right: 0.7rem;           /* Ajusta la distancia desde la derecha */
+   margin:1rem;
+    padding: 0.1rem;
+    float: right;
+    height: 1.2rem;
+    width: 6.25rem;
+    font-size: contain;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-image: url(imagen/usuario.png);
+    color: #fff;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+nav .compras2{
+  position: absolute;      /* Permite colocar en la esquina */
+    top: -0.4rem;             /* Ajusta la distancia desde arriba */
+    right: 4rem;           /* Ajusta la distancia desde la derecha */
+   margin:1rem;
+    padding: 0.1rem;
+    float: right;
+    height: 1.2rem;
+    width: 6.25rem;
+    font-size: contain;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-image: url(imagen/busqueda-de-lupa.png);
+    color: #fff;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.sneakers{
+    width: 100%;
+    height: 100vh;
+    background-image: url(imagen/uno.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+}
+
+section.content article{
+  background-color: #000;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    transform: translate(0rem);
+    text-align: center;
+    color: #fff;
+}
+
+section.content article button{
+    background-color: #000;
+    color: #fff;
+    padding: 0.6rem 1.25rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border:0.06rem solid #c9c6c6;
+    transition: transform 0.3s ease;
+}
+
+section.content article button:hover {
+
+    color: #fff;
+    padding: 0.6rem 1.25rem;
+    font-size: 1rem;
+    cursor: pointer;
+  transform: scale(1.1);
+  border: 0.2rem solid #fff;
+}
+
+.cuad{
+    display: flex;
+    flex-wrap: nowrap;
+    width: 12.5rem;
+    height: 12.5rem;
+    background-color: #000;
+    color: #fff;
+    margin-bottom: 1.25rem;
+    padding: 0;
+    
+}
+
+#cont {
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+#cont div{
+    height: 26rem;
+    width: 26rem;
+    transform: translate(0rem);
+    background-color: #000;
+    margin: 0.4rem;
+    text-align: center;
+    border-radius: 1rem;
+}
+
+/* Contenedor general */
+#cont {
+  display: flex;
+  justify-content: center;
+  gap: 0.1rem;             /* espacio entre cards */
+  flex-wrap: wrap;       /* si se achica la pantalla, bajan */
+  padding: 1rem;
+}
+
+/* Estilos base de las cards */
+#cont > div {
+  width: 400px;
+  height: 450px;
+  background: #f5f5f5;
+  border-radius: 15px;
+  overflow: hidden;       /* evita que la imagen se salga en el zoom */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s ease; /* zoom suave en la card */
+}
+
+/* Efecto al pasar el mouse por la card completa */
+#cont > div:hover {
+  transform: scale(1.05);
+}
+
+/* Título y botón */
+#cont h3 {
+  margin: 10px 0;
+}
+
+#cont button {
+  padding: 8px 15px;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#cont button:hover {
+  background: #555;
+}
+
+#cont div#card1{
+    background-image: url(imagen/dos.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: zoom 0.3s ease;
+    cursor: pointer;
+    }
+
+#cont div#card2{
+    background-image: url(imagen/tres.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: zoom 0.3s ease;
+    cursor: pointer;
+}
+
+
+#cont div#card3{
+    background-image: url(imagen/cuatro.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: zoom 0.3s ease;
+    cursor: pointer;
+}
+
+.seccion{
+    font-weight: lighter;
+    margin-left: 2.5rem;
+}
+
+ .productos-scroll {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;     /* Scroll horizontal */
+  padding: 10px;
+  border: 2px solid #ddd;
+  scroll-behavior: smooth; /* Desplazamiento suave */
+}
+
+.producto {
+  flex: 0 0 250px;       /* ancho fijo de cada card */
+  height: 250px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.producto img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.contenedor {
+  display: flex;          /* Pone los videos lado a lado */
+  height: 100vh;
+}
+
+.video-container {
+  position: relative;
+  flex: 1;                /* Cada video ocupa 50% del ancho */
+  overflow: hidden;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       /* Hace que el video cubra el espacio */
+}
+
+.btn {
+  position: absolute;
+  bottom: 20rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 24px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.6);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+        
+main{
+  flex: 1;
+}
+
+.opa{
+  display: flex;
+}
+
+.btn-externo {
+  display: block;          /* para que sea tipo bloque */
+  width: 100%;             /* ocupa todo el ancho disponible */
+  padding: 15px 0;
+  margin:0;          /* separación arriba/abajo */
+  font-size: 0.8rem;
+  text-align: center;
+  color: #000;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight:800;
+}
+
+.btn-externo:hover {
+  background-color: #b0b0b0;
+}
+
+div.dos {
+font-size: 1.5rem;
+}
+
+div.dos p{
+  font-size: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  color: #000;
+  font-weight: 700;
+}
+
+.boton-contenedor {
+  text-align: center; /* centra todo lo que esté dentro del div */
+  margin: 20px 0;    /* opcional: espacio arriba y abajo */
+}
+
+.btn-negro {
+  background-color: #000;  /* fondo negro */
+  color: #fff;             /* texto blanco */
+  padding: 12px 30px;      /* tamaño del botón */
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-negro:hover {
+  background-color: #333;  /* cambia a gris oscuro al pasar el mouse */
+}
+
+
+.parent2 {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 8px;
+}
+    
+.parent2 > .div1 {
+    grid-column: span 3 / span 3;
+    grid-row: span 6 / span 6;
+    background-color: aqua;
+}
+
+.parent2 > .div2 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    background-color: red;
+}
+
+.parent2 > .div3 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    grid-row-start: 4;
+    background-color: black;
+}
+
+.parent2 > .div4 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 6;
+    grid-row-start: 1;
+    background-color: blue;
+}
+
+.parent2 > .div5 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 6;
+    grid-row-start: 4;
+    background-color: greenyellow;
+}
+        
+.secciondos{
+    font-weight: lighter;
+    margin-top: 2rem;
+    text-align: center;
+    color: #fff;
+    background-color: #000;
+
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.container h1 {
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-carousel {
+    position: relative;
+    background: #c9d7ea;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 2px solid #cde7f6;
+    margin-bottom: 40px;
+}
+
+.scroll-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    position: relative;
+    padding: 10px 0;
+}
+
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.products-wrapper {
+    display: flex;
+    gap: 25px;
+    padding: 10px 0;
+    transition: transform 0.3s ease;
+}
+
+.product-card {
+    flex: 0 0 280px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    position: relative;
+    border: 1px solid #e8e8e8;
+}
+
+.product-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #333, #666);
+    border-radius: 12px 12px 0 0;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+    border-color: #333;
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(135deg, #d8e3ee, #e9ecef);
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #f0f0f0;
+}
+
+.product-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(202, 223, 245, 0.7), transparent);
+    transition: left 0.6s;
+}
+
+.product-card:hover .product-image::before {
+    left: 100%;
+}
+
+.product-card:hover .product-image {
+    background: linear-gradient(135deg, #b8d8e9, #bed1e3);
+}
+
+.product-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+    text-transform: capitalize;
+}
+
+.product-description {
+    font-family: 'Montserrat', sans-serif;
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.product-price {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.product-price::before {
+    content: '$';
+    font-size: 1.2rem;
+    vertical-align: top;
+}
+
+.buy-button {
+    width: 100%;
+    padding: 14px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.buy-button:hover {
+    background: #555;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(51, 51, 51, 0.3);
+}
+
+.buy-button:active {
+    transform: translateY(0);
+}
+
+/* Flechas de navegación */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    border: 2px solid #333;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: #333;
+    transition: all 0.3s ease;
+    z-index: 10;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-weight: bold;
+}
+
+.arrow:hover {
+    background: #333;
+    color: #fff;
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.arrow.left {
+    left: -25px;
+}
+
+.arrow.right {
+    right: -25px;
+}
+
+.arrow:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    border-color: #ccc;
+    color: #ccc;
+}
+
+.arrow:disabled:hover {
+    background: #fff;
+    color: #ef2121;
+    transform: translateY(-50%) scale(1);
+}
+
+/* Indicadores de scroll */
+.scroll-indicator {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ddd;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.dot:hover {
+    background: #d91717;
+    transform: scale(1.1);
+}
+
+.dot.active {
+    background: #333;
+    transform: scale(1.2);
+    border-color: #333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .container h1 {
+        font-size: 2rem;
+    }
+    
+    .product-card {
+        flex: 0 0 250px;
+    }
+    
+    .arrow {
+        display: none;
+    }
+    
+    .product-carousel {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container h1 {
+        font-size: 1.8rem;
+    }
+    
+    .product-card {
+        flex: 0 0 220px;
+    }
+    
+    .product-carousel {
+        padding: 15px;
+    }
+    
+    .product-title {
+        font-size: 1.2rem;
+    }
+    
+    .product-price {
+        font-size: 1.3rem;
+    }
+}
+
+/* Animaciones adicionales */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.product-card {
+    animation: slideIn 0.6s ease forwards;
+}
+
+.product-card:nth-child(1) { animation-delay: 0.1s; }
+.product-card:nth-child(2) { animation-delay: 0.2s; }
+.product-card:nth-child(3) { animation-delay: 0.3s; }
+.product-card:nth-child(4) { animation-delay: 0.4s; }
+
+/* Efecto de carga */
+.product-carousel {
+    opacity: 0;
+    animation: fadeIn 0.8s ease 0.3s forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 8px;
+}
+
+     .button-close {
+  position: absolute;
+ top: 7rem;   /* lo pones donde quieras */
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgb(255, 255, 255);
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-family: 'open sans', sans-serif;
+    background-color: transparent;
+    border-color: #fff;
+}
+
+.div1 {
+    grid-column: span 3 / span 3;
+    grid-row: span 6 / span 6;
+    height: 40rem;
+    width: 98%;
+    background-image: url(imagen/cinco.jpg);
+    margin-left: 1rem;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-color: red;
+    object-fit: fill;
+      border-radius: 1rem;
+      position: relative;
+}
+
+.div1::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* ocupa todo el div */
+  background-color: rgba(0,0,0,0.5); /* color semitransparente encima */
+  border-radius: 1rem; /* opcional */
+}
+
+.div1 .texto {
+  position: absolute;
+ top: 4.5rem;   /* lo pones donde quieras */
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgb(255, 255, 255);
+  font-size: 0.8rem;
+  font-weight: lighter;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-family: 'open sans', sans-serif;
+}
+
+.div1 .texto-grande{
+      position: absolute;
+  top: 2rem;       /* lo pones donde quieras */
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgb(255, 255, 255);
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-family: 'open sans', sans-serif;
+}
+.div2 {
+  height: 20rem;
+  width: 25rem;
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    background-image: url(imagen/seis.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    margin-bottom: 0;
+    background-color: blue;
+    object-fit: fill;
+    border-radius: 1rem;
+    position: relative;
+}
+
+
+.div2::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* ocupa todo el div */
+  background-color: rgba(0,0,0,0.5); /* color semitransparente encima */
+  border-radius: 1rem; /* opcional */
+}
+
+.div3 {
+  height: 19.5rem;
+  width: 25rem;
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    grid-row-start: 4;
+    background-image: url(imagen/siete.jpg);
+    background-size:100% 100%;
+    background-repeat: no-repeat;
+    margin-bottom: 0;
+    background-color: green;
+    object-fit: fill;
+      border-radius: 1rem;
+      position: relative;
+ 
+}
+
+.div3::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* ocupa todo el div */
+  background-color: rgba(0,0,0,0.5); /* color semitransparente encima */
+  border-radius: 1rem; /* opcional */
+}
+
+.div4 {
+   padding-left: 1rem;
+  height: 20rem;
+  width: 94%;
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 6;
+    grid-row-start: 1;
+    background-image: url(imagen/ocho.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    margin: 0;
+   background-color: yellow;
+   object-fit: fill;
+     border-radius: 1rem;
+     position: relative;
+}
+
+.div4::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* ocupa todo el div */
+  background-color: rgba(0,0,0,0.5); /* color semitransparente encima */
+  border-radius: 1rem; /* opcional */
+}
+
+.div5 {
+    padding-left:1rem ;
+  height: 19.5rem;
+  width: 94%;
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-column-start: 6;
+    grid-row-start: 4;
+    background-image: url(imagen/nueve.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    margin: 0;
+    background-color: purple;
+    object-fit: fill;
+      border-radius: 1rem;
+      position: relative;
+}
+
+.div5::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* ocupa todo el div */
+  background-color: rgba(0,0,0,0.5); /* color semitransparente encima */
+  border-radius: 1rem; /* opcional */
+}
+
+div.content {
+  background-color: #000;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    transform: translate(0rem);
+    text-align: center;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.logosas {
+    display:flex;
+    gap: 2rem;
+    align-items: center;
+    padding: 1rem;
+}
+
+.logosas .icon{
+    height: 2rem;
+    width: auto;
+}
+.logosas .icon2{
+    height: auto;
+    width: 5rem;
+}
+
+div.fin{
+    padding: 2rem;
+    position: relative;
+}
+
+
+div.fin .final {
+ width: 20rem;
+  height: 3rem;
+  font-size: 1rem;
+  padding-right: 2.5rem;   /* deja espacio para la flecha */
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+}
+
+
+/* Flecha dentro del input */
+div.fin::after {
+  content: "➔";
+  position: absolute;
+  left: 20rem;
+  top: 72%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: gray;
+  pointer-events: none;   /* para no bloquear clics */
+}
+
+div.fin .final{
+    width: 20rem;
+    height: 3rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+div.fin p{
+    font-family:"Monserrat";
+    font-size: 2rem;
+}
+
+
+
+
+/* Botones + imágenes */
+div.fin form a {
+    align-items: flex-end;
+    text-align: right;
+  border: none !important;
+  background: none !important;
+  padding: 0 !important;
+  cursor: pointer;
+  float: right;
+  border-radius: 2rem;
+  background-color: #fff;
+}
+
+div.fin form a img.fotters {
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 2rem;
+}
+
+.fotters:hover {
+    transform: scale(1.1); /* agranda un poco */
+    transition: transform 0.3s ease; /* animación suave */
+    filter: brightness(1.2); /* hace la imagen más brillante */
+    cursor: pointer; /* cambia el cursor a mano */
+    background-color: #e93131;
+}
+
+
+footer {
+  color:inherit;
+  text-decoration: none;
+  justify-content: center;
+  background-color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;   /* separa del contenido anterior */
+  display: flex;
+  gap: 1rem;
+  font-size: 0.7rem;
+} 
+
+
+footer img.fin-prin{
+    display: flex;
+    height: 1rem;
+    width: 1rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+footer a{
+  color:inherit;
+  text-decoration: none;
+}
